@@ -1,0 +1,76 @@
+{
+  "workouts": [
+    {
+      "id": "b0b6e7a4-8c2d-4d7c-8c9f-0d2e0f2b1a01",
+      "title": "Upper Body Strength",
+      "subtitle": "Push/Pull basics",
+      "icon": "dumbbell",
+      "category": "Strength",
+      "description": "A balanced push/pull session focusing on chest, back, and arms. Emphasize controlled reps and full range of motion."
+    },
+    {
+      "id": "6f3c9f2a-1d4e-4f6e-9a2b-5b3a7c8d9e10",
+      "title": "Lower Body Strength",
+      "subtitle": "Squats & Lunges",
+      "icon": "figure.strengthtraining.traditional",
+      "category": "Strength",
+      "description": "Lower-body compound movements to build strength in quads, glutes, and hamstrings. Keep posture tall and brace your core."
+    },
+    {
+      "id": "e1c2d3b4-a5f6-4789-8b0c-1d2e3f4a5b6c",
+      "title": "Core Focus",
+      "subtitle": "Planks & Holds",
+      "icon": "figure.core.training",
+      "category": "Strength",
+      "description": "Core stabilization with planks and anti-rotation movements. Aim for steady breathing and neutral spine."
+    },
+    {
+      "id": "a1111111-2222-3333-4444-555555555555",
+      "title": "HIIT Intervals",
+      "subtitle": "High intensity bouts",
+      "icon": "flame",
+      "category": "Cardio",
+      "description": "Alternating bursts of high effort with recovery periods to boost cardio fitness. Keep work intervals short and focused."
+    },
+    {
+      "id": "b2222222-3333-4444-5555-666666666666",
+      "title": "Steady-State Cardio",
+      "subtitle": "Low impact endurance",
+      "icon": "figure.outdoor.cycle",
+      "category": "Cardio",
+      "description": "Maintain a comfortable pace to build aerobic capacity. You should be able to speak in short sentences while moving."
+    },
+    {
+      "id": "c3333333-4444-5555-6666-777777777777",
+      "title": "Brisk Walk",
+      "subtitle": "Moderate pace",
+      "icon": "figure.walk",
+      "category": "Cardio",
+      "description": "A brisk, joint-friendly walk to raise heart rate and energy. Choose a route with minimal traffic for uninterrupted pacing."
+    },
+    {
+      "id": "d4444444-5555-6666-7777-888888888888",
+      "title": "Full Body Mobility",
+      "subtitle": "Gentle routine",
+      "icon": "figure.cooldown",
+      "category": "Mobility",
+      "description": "A gentle series of mobility drills to reduce stiffness and improve range of motion. Move slowly and avoid pain."
+    },
+    {
+      "id": "e5555555-6666-7777-8888-999999999999",
+      "title": "Stretch & Recover",
+      "subtitle": "Flexibility focus",
+      "icon": "figure.cooldown",
+      "category": "Mobility",
+      "description": "Static stretches for major muscle groups. Hold each stretch lightly and avoid bouncing."
+    },
+    {
+      "id": "f6666666-7777-8888-9999-000000000000",
+      "title": "Yoga Flow",
+      "subtitle": "Light vinyasa",
+      "icon": "figure.yoga",
+      "category": "Mobility",
+      "description": "A light vinyasa flow to connect breath with movement. Focus on smooth transitions and calm breathing."
+    }
+  ]
+}
